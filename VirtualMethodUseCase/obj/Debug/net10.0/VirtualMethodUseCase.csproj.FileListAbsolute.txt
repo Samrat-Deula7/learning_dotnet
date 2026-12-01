@@ -1,0 +1,15 @@
+E:\Learning_Folder\Learning_dotnet\VirtualMethodUseCase\bin\Debug\net10.0\VirtualMethodUseCase.exe
+E:\Learning_Folder\Learning_dotnet\VirtualMethodUseCase\bin\Debug\net10.0\VirtualMethodUseCase.deps.json
+E:\Learning_Folder\Learning_dotnet\VirtualMethodUseCase\bin\Debug\net10.0\VirtualMethodUseCase.runtimeconfig.json
+E:\Learning_Folder\Learning_dotnet\VirtualMethodUseCase\bin\Debug\net10.0\VirtualMethodUseCase.dll
+E:\Learning_Folder\Learning_dotnet\VirtualMethodUseCase\bin\Debug\net10.0\VirtualMethodUseCase.pdb
+E:\Learning_Folder\Learning_dotnet\VirtualMethodUseCase\obj\Debug\net10.0\VirtualMethodUseCase.GeneratedMSBuildEditorConfig.editorconfig
+E:\Learning_Folder\Learning_dotnet\VirtualMethodUseCase\obj\Debug\net10.0\VirtualMethodUseCase.AssemblyInfoInputs.cache
+E:\Learning_Folder\Learning_dotnet\VirtualMethodUseCase\obj\Debug\net10.0\VirtualMethodUseCase.AssemblyInfo.cs
+E:\Learning_Folder\Learning_dotnet\VirtualMethodUseCase\obj\Debug\net10.0\VirtualMethodUseCase.csproj.CoreCompileInputs.cache
+E:\Learning_Folder\Learning_dotnet\VirtualMethodUseCase\obj\Debug\net10.0\VirtualMethodUseCase.sourcelink.json
+E:\Learning_Folder\Learning_dotnet\VirtualMethodUseCase\obj\Debug\net10.0\VirtualMethodUseCase.dll
+E:\Learning_Folder\Learning_dotnet\VirtualMethodUseCase\obj\Debug\net10.0\refint\VirtualMethodUseCase.dll
+E:\Learning_Folder\Learning_dotnet\VirtualMethodUseCase\obj\Debug\net10.0\VirtualMethodUseCase.pdb
+E:\Learning_Folder\Learning_dotnet\VirtualMethodUseCase\obj\Debug\net10.0\VirtualMethodUseCase.genruntimeconfig.cache
+E:\Learning_Folder\Learning_dotnet\VirtualMethodUseCase\obj\Debug\net10.0\ref\VirtualMethodUseCase.dll
