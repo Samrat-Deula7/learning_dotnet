@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VirtualMethodUseCase")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e179b52d34eaa9534b56a0d69016d3911edde19b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2073a57d72569317671ed1ef447c835f291abbbc")]
 [assembly: System.Reflection.AssemblyProductAttribute("VirtualMethodUseCase")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VirtualMethodUseCase")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -4,16 +4,9 @@ using System.Security.Cryptography.X509Certificates;
 var numbers = new List<int> { 1, 4, 6, -1, 12, 44, -8, -19 };
 bool shallAddPositiveOnly = true;
 
-int sum;
+NumberSumCalculator calculator = shallAddPositiveOnly ? new PositiveNumberSumCalculator() : new NumberSumCalculator();
 
-if (shallAddPositiveOnly)
-{
-    sum = new PositiveNumberSumCalculator().Calculate(numbers);
-}
-else
-{
-    sum = new NumberSumCalculator().Calculate(numbers);
-}
+int sum = calculator.Calculate(numbers);
 
 Console.WriteLine("Sum is :" + sum);
 
