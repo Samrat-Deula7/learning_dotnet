@@ -1,0 +1,17 @@
+E:\Learning_Folder\Learning_dotnet\CookieCookBook\bin\Debug\net11.0\CookieCookBook.exe
+E:\Learning_Folder\Learning_dotnet\CookieCookBook\bin\Debug\net11.0\CookieCookBook.deps.json
+E:\Learning_Folder\Learning_dotnet\CookieCookBook\bin\Debug\net11.0\CookieCookBook.runtimeconfig.json
+E:\Learning_Folder\Learning_dotnet\CookieCookBook\bin\Debug\net11.0\CookieCookBook.runtimeconfig.dev.json
+E:\Learning_Folder\Learning_dotnet\CookieCookBook\bin\Debug\net11.0\CookieCookBook.dll
+E:\Learning_Folder\Learning_dotnet\CookieCookBook\bin\Debug\net11.0\CookieCookBook.pdb
+E:\Learning_Folder\Learning_dotnet\CookieCookBook\obj\Debug\net11.0\CookieCookBook.GeneratedMSBuildEditorConfig.editorconfig
+E:\Learning_Folder\Learning_dotnet\CookieCookBook\obj\Debug\net11.0\CookieCookBook.AssemblyInfoInputs.cache
+E:\Learning_Folder\Learning_dotnet\CookieCookBook\obj\Debug\net11.0\CookieCookBook.AssemblyInfo.cs
+E:\Learning_Folder\Learning_dotnet\CookieCookBook\obj\Debug\net11.0\CookieCookBook.csproj.CoreCompileInputs.cache
+E:\Learning_Folder\Learning_dotnet\CookieCookBook\obj\Debug\net11.0\CookieCookBook.sourcelink.json
+E:\Learning_Folder\Learning_dotnet\CookieCookBook\obj\Debug\net11.0\CookieCookBook.dll
+E:\Learning_Folder\Learning_dotnet\CookieCookBook\obj\Debug\net11.0\refint\CookieCookBook.dll
+E:\Learning_Folder\Learning_dotnet\CookieCookBook\obj\Debug\net11.0\CookieCookBook.pdb
+E:\Learning_Folder\Learning_dotnet\CookieCookBook\obj\Debug\net11.0\CookieCookBook.genruntimeconfig.cache
+E:\Learning_Folder\Learning_dotnet\CookieCookBook\obj\Debug\net11.0\ref\CookieCookBook.dll
+E:\Learning_Folder\Learning_dotnet\CookieCookBook\obj\Debug\net11.0\CookieCo.7A4D7963.Up2Date
