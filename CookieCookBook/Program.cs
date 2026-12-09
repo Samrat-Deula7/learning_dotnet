@@ -1,14 +1,19 @@
-﻿var cookiesRecipesApp = new CookieRecipesApp();
+﻿using CookieCookBook.Recipes;
+using CookieCookBook.Recipes.Ingredients;
+
+var cookiesRecipesApp = new CookieRecipesApp(
+    new RecipesRepository(),
+    new RecipesConsoleUserInteraction());
 cookiesRecipesApp.Run();
 
-class CookieRecipesApp
+public class CookieRecipesApp
 {
-    private readonly RecipesRepository _recipesRepository;
-    private readonly RecipesUserInteraction _recipesUserInteraction;
+    private readonly IRecipesRepository _recipesRepository;
+    private readonly IRecipesUserInteraction _recipesUserInteraction;
 
     public CookieRecipesApp(
-        RecipesRepository recipesRepository,
-        RecipesUserInteraction recipesUserInteraction
+        IRecipesRepository recipesRepository,
+        IRecipesUserInteraction recipesUserInteraction
     )
     {
         _recipesRepository = recipesRepository;
@@ -42,3 +47,54 @@ class CookieRecipesApp
         _recipesUserInteraction.Exit();
     }
 }
+
+public interface IRecipesUserInteraction
+{
+    void ShowMessage(string message);
+    void Exit();
+}
+public class RecipesConsoleUserInteraction : IRecipesUserInteraction
+{
+    public void ShowMessage(string message)
+    {
+        Console.WriteLine(message);
+    }
+    public void Exit()
+    {
+        Console.WriteLine("Press any key to close.");
+        Console.ReadKey();
+    }
+
+
+}
+
+public interface IRecipesRepository
+{
+    List<Recipe> Read(string filePath);
+}
+public class RecipesRepository : IRecipesRepository
+{
+    public List<Recipe> Read(string filePath)
+    {
+        return new List<Recipe>
+        {
+            new Recipe(
+                new List<Ingredient>
+                {
+                    new WheatFlour(),
+                    new Butter(),
+                    new Sugar()
+                }
+            ),
+            new Recipe(
+                new List<Ingredient>
+                {
+                    new CocoaPowder(),
+                    new SpeltFlour(),
+                    new Cinnamon()
+                }
+            ),
+        };
+    }
+}
+
