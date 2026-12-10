@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ImporvedDiceGame")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1c286a0b382b0b20c537e7a336a5018c5b3965ee")]
 [assembly: System.Reflection.AssemblyProductAttribute("ImporvedDiceGame")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ImporvedDiceGame")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -5,13 +5,48 @@ using CookieCookBook.Recipes;
 using CookieCookBook.Recipes.Ingredients;
 using static RecipesRepository;
 
+const FileFormat Format = FileFormat.Json;
+
+IStringsRepository stringsRepository = Format == FileFormat.Json ?
+    new StringJsonRepository() :
+    new StringTextualRepository();
+
+const string FileName = "recipes";
+var FileMetadata = new FileMetadata(FileName, Format);
+
 var ingredientsRegister = new IngredientsRegister();
 
 var cookiesRecipesApp = new CookieRecipesApp(
     new RecipesRepository(new StringJsonRepository(), ingredientsRegister),
     new RecipesConsoleUserInteraction(ingredientsRegister));
-cookiesRecipesApp.Run("recipes.json");
 
+cookiesRecipesApp.Run(FileMetadata.ToPath());
+
+public class FileMetadata
+{
+    public string Name { get; }
+    public FileFormat Format { get; }
+
+    public FileMetadata(string name, FileFormat format)
+    {
+        Name = name;
+        Format = format;
+    }
+
+    public string ToPath() => $"{Name}.{Format.AsFileExtension()}";
+}
+
+public static class FileFormatExtensions
+{
+    public static string AsFileExtension(this FileFormat fileFormat) =>
+    fileFormat == FileFormat.Json ? "json" : "txt";
+}
+
+public enum FileFormat
+{
+    Json,
+    Txt
+}
 public class CookieRecipesApp
 {
     private readonly IRecipesRepository _recipesRepository;
