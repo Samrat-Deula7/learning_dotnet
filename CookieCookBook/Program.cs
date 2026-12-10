@@ -1,5 +1,6 @@
 ﻿using System.Diagnostics.Metrics;
 using System.Globalization;
+using System.Text.Json;
 using CookieCookBook.Recipes;
 using CookieCookBook.Recipes.Ingredients;
 using static RecipesRepository;
@@ -7,9 +8,9 @@ using static RecipesRepository;
 var ingredientsRegister = new IngredientsRegister();
 
 var cookiesRecipesApp = new CookieRecipesApp(
-    new RecipesRepository(new StringTextualRepository(), ingredientsRegister),
+    new RecipesRepository(new StringJsonRepository(), ingredientsRegister),
     new RecipesConsoleUserInteraction(ingredientsRegister));
-cookiesRecipesApp.Run("recipes.txt");
+cookiesRecipesApp.Run("recipes.json");
 
 public class CookieRecipesApp
 {
@@ -250,6 +251,25 @@ public class StringTextualRepository : IStringsRepository
     public void Write(string filePath, List<string> strings)
     {
         File.WriteAllText(filePath, string.Join(Separator, strings));
+    }
+}
+
+public class StringJsonRepository : IStringsRepository
+{
+    private static readonly string Separator = Environment.NewLine;
+    public List<string> Read(string filePath)
+    {
+        if (File.Exists(filePath))
+        {
+            var fileContents = File.ReadAllText(filePath);
+            return JsonSerializer.Deserialize<List<string>>(fileContents);
+        }
+        return new List<string>();
+    }
+
+    public void Write(string filePath, List<string> strings)
+    {
+        File.WriteAllText(filePath, JsonSerializer.Serialize(strings));
     }
 }
 
