@@ -227,30 +227,30 @@ public class RecipesRepository : IRecipesRepository
         }
         _StringsRepository.Write(filePath, recipesAsStrings);
     }
+}
+public interface IStringsRepository
+{
+    List<string> Read(string filePath);
+    void Write(string filePath, List<string> strings);
+}
 
-    public interface IStringsRepository
+public class StringTextualRepository : IStringsRepository
+{
+    private static readonly string Separator = Environment.NewLine;
+    public List<string> Read(string filePath)
     {
-        List<string> Read(string filePath);
-        void Write(string filePath, List<string> strings);
+        if (File.Exists(filePath))
+        {
+            var fileContents = File.ReadAllText(filePath);
+            return fileContents.Split(Separator).ToList();
+        }
+        return new List<string>();
     }
 
-    public class StringTextualRepository : IStringsRepository
+    public void Write(string filePath, List<string> strings)
     {
-        private static readonly string Separator = Environment.NewLine;
-        public List<string> Read(string filePath)
-        {
-            if (File.Exists(filePath))
-            {
-                var fileContents = File.ReadAllText(filePath);
-                return fileContents.Split(Separator).ToList();
-            }
-            return new List<string>();
-        }
-
-        public void Write(string filePath, List<string> strings)
-        {
-            File.WriteAllText(filePath, string.Join(Separator, strings));
-        }
+        File.WriteAllText(filePath, string.Join(Separator, strings));
     }
 }
+
 
