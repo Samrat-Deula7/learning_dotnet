@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CookieCookBook")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+61c6daaf44cf28f53c238e67a0cfa8603b7326da")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+56cffa2df7df9b1a445d8c4259f2f447b2c112d5")]
 [assembly: System.Reflection.AssemblyProductAttribute("CookieCookBook")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CookieCookBook")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
