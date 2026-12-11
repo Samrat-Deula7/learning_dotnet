@@ -5,7 +5,7 @@ using CookieCookBook.Recipes;
 using CookieCookBook.Recipes.Ingredients;
 using static RecipesRepository;
 
-const FileFormat Format = FileFormat.Json;
+const FileFormat Format = FileFormat.Txt;
 
 IStringsRepository stringsRepository = Format == FileFormat.Json ?
     new StringJsonRepository() :
@@ -17,7 +17,7 @@ var FileMetadata = new FileMetadata(FileName, Format);
 var ingredientsRegister = new IngredientsRegister();
 
 var cookiesRecipesApp = new CookieRecipesApp(
-    new RecipesRepository(new StringJsonRepository(), ingredientsRegister),
+    new RecipesRepository(stringsRepository, ingredientsRegister),
     new RecipesConsoleUserInteraction(ingredientsRegister));
 
 cookiesRecipesApp.Run(FileMetadata.ToPath());
