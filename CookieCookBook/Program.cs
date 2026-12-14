@@ -6,21 +6,31 @@ using CookieCookBook.FileAccess;
 using CookieCookBook.Recipes;
 using CookieCookBook.Recipes.Ingredients;
 
-const FileFormat Format = FileFormat.Json;
+try
+{
 
-IStringsRepository stringsRepository = Format == FileFormat.Json ?
-    new StringJsonRepository() :
-    new StringTextualRepository();
+    const FileFormat Format = FileFormat.Json;
 
-const string FileName = "recipes";
-var FileMetadata = new FileMetadata(FileName, Format);
+    IStringsRepository stringsRepository = Format == FileFormat.Json ?
+        new StringJsonRepository() :
+        new StringTextualRepository();
 
-var ingredientsRegister = new IngredientsRegister();
+    const string FileName = "recipes";
+    var FileMetadata = new FileMetadata(FileName, Format);
 
-var cookiesRecipesApp = new CookieRecipesApp(
-    new RecipesRepository(stringsRepository, ingredientsRegister),
-    new RecipesConsoleUserInteraction(ingredientsRegister));
+    var ingredientsRegister = new IngredientsRegister();
 
-cookiesRecipesApp.Run(FileMetadata.ToPath());
+    var cookiesRecipesApp = new CookieRecipesApp(
+        new RecipesRepository(stringsRepository, ingredientsRegister),
+        new RecipesConsoleUserInteraction(ingredientsRegister));
 
+    cookiesRecipesApp.Run(FileMetadata.ToPath());
+
+}
+catch (Exception ex)
+{
+    Console.WriteLine("Sorry! The application experienced" +
+    "an unexpected error and will have to be closed. " +
+    "Ther error message: " + ex.Message);
+}
 
